@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunday Bite</title>
+    <link rel="shortcut icon" href="./icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- home div -->
+    <div class="Home NonAdmin" id="Home">
+        <span class="MenuToggler">
+            <i class="bi bi-list"></i>
+        </span>
+        <header>
+            <nav class="Close">
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Menu" class="LoggedIn">Our Menu</a>
+                <a id="SignInTag" class="UserLoggedOut">Sign In</a>
+                <a id="SignUpTag" class="UserLoggedOut">Sign Up</a>
+                <a href="#MyOrders" id="MyOrdersTag" class="LoggedIn"> My Orders</a>
+                <a id="AccountTag" class="LoggedIn"> Account</a>
+            </nav>
+
+
+        </header>
+        <div class="HomeInfo">
+            <h1>
+                The Sunday Bite
+            </h1>
+
+            <h3>Delicious food for every mood.</h3>
+            <br>
+            <a href="#Menu" class="button" id="OrderBtn">Order Now</a>
+        </div>
+
+        <div class="DisplayImage"></div>
+    </div>
+
+    <!-- Home end --
+
+
+    <!-- About Us -->
+
+    <div class="About NonAdmin" id="About">
+        <div class="DisplayImage"></div>
+        <div class="Content">
+            <h1>All About TSB</h1>
+
+            <p>We have been serving irresistible comfort food since 1999.
+                Our mission is to keep you smiling with every bite.
+            </p>
+
+            <p>Treat yourself to a feel-good meal today!</p>
+
+            <button><a href="#Contact">Learn More</a></button>
+        </div>
+    </div>
+    <!-- end of About Us -->
+
+    <!-- Menu -->
+    <div class="Menu NonAdmin" id="Menu">
+        <div class="MenuHeader">
+            <h2>What We Offer</h2>
+            <h5>Curious? Here are our most popular menu items.</h5>
+            <select list="FoodCategories" name="FoodCategory" id="FoodCategory" onchange="SortMenu()">
+                <option value="All" selected>All</option>
+                <option value="Drinks">Drinks</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Meat">Meat</option>
+                <option value="Burger">Hamburger</option>
+                <option value="Rice">Rice</option>
+            </select>
+        </div>
+        <div class="MenuList">
+
+            <h2>Log in to see menu</h2>
+            <!-- Sample Items -->
+
+            <!-- <a class="button" href="#Home"> Log In To see Menu</a> -->
+            <!-- <div class="MenuItem">
+                <img src="./Images/Drinks/Peach Blue.png" alt="FoodItemImage">
+                <div class="FoodItem">
+                    <h5 class="ItemTitle">Ice Lemonade</h5>
+                    <p id="FoodItemDescription">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae,
+                        explicabo.</p>
+                    <p class="Cost">Ksh.<span class="FoodItemCost">1200</span> </p>
+                    <input type="number" placeholder="1" min="1" name="Quantity" id="Quantity">
+                    <button class="OrderItemBtn">Order</button>
+                </div>
+            </div> -->
+        </div>
+
+    </div>
+    <!-- Menu end -->
+
+    <!-- Testimonial -->
+    <div class="Testimonials NonAdmin">
+        <h3>What Our Clients Say?</h3>
+
+        <div class="TestList">
+            <div class="Test">
+                <img src="./Customer1.png" alt="CustomerImage">
+                <div>
+                    <p>
+                        Testimonials are short quotes from people who love your brand. It's a great way to convince
+                        customers to try your services.
+                    </p>
+                    <div class="Stars">
+                        <i class="bi bi-star-fill">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </i><i class="bi bi-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="Test">
+                <img src="./Customer2.png" alt="CustomerImage">
+                <div>
+                    <p>
+                        Testimonials are short quotes from people who love your brand. It's a great way to convince
+                        customers to try your services.
+                    </p>
+                    <div class="Stars">
+                        <i class="bi bi-star-fill">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </i><i class="bi bi-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="Test">
+                <img src="./Customer3.png" alt="CustomerImage">
+                <div>
+                    <p>
+                        Testimonials are short quotes from people who love your brand. It's a great way to convince
+                        customers to try your services.
+                    </p>
+                    <div class="Stars">
+                        <i class="bi bi-star-fill">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </i><i class="bi bi-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Testimonial End -->
+
+    <!-- Contact -->
+
+    <div class="Contact NonAdmin" id="Contact">
+        <div class="DisplayImage"></div>
+
+        <div class="ContactInfo">
+            <h1>Contact Us</h1>
+
+            <span>
+                <h4>EMAIL ADDRESS</h4>
+                <a href="mailto:hello@thisbusiness.com" target="_blank">hello@thisbusiness.com</a>
+            </span>
+
+            <span>
+                <h4>Mailing Address</h4>
+                <p>123 Anywhere St. Any City, ST 12345</p>
+            </span>
+
+
+            <span>
+                <h4>Phone Number</h4>
+                <p>(123) 456-7890</p>
+            </span>
+        </div>
+
+
+    </div>
+    <!-- Contact end -->
+
+    <!-- scroll Up -->
+    <span id="ScrollTop"><i class="bi bi-arrow-up-square-fill"></i></span>
+
+    <!-- admin Panel -->
+
+    <div class="AdminSection Admin" id="AdminSection">
+        <!-- admin control panel -->
+        <div class="AdminNavigation">
+            <img src="./admin.png" alt="adminicon">
+            <a id="OrdersView" class="button link" href="#OrdersPop">Orders</a>
+            <a id="CompletedOrdersTag" href="#CompletedOrders" class="button link">Completed Orders</a>
+            <a id="ViewMealsTag" href="#AllMeals" class="button link">All Meals</a>
+            <a id="AddNewMealTag" href="#AddNewMealForm" class="button link">Add New Meal</a>
+            <a id="AddNewAdminTag" class="button link">Add New Admin</a>
+            <button type="submit" id="LogOutBtn">Log Out</button>
+        </div>
+
+       <div class="AdminItemsHolder">
+            <!-- orders placed by customers -->
+            <div class="OrdersPop" id="OrdersPop">
+                 <!-- <h3>Customer Orders</h3> done form firebase -->
+            </div>
+            <div class="CompletedOrders" id="CompletedOrders">
+                <!-- List of Completed Orders -->
+            </div>
+
+            <!-- all meals in the hotel -->
+            <div class="AllMeals" id="AllMeals">
+                <!-- gets data for all available meals -->
+            </div>
+       </div>
+
+    </div>
+
+    <!-- Add  a meal form -->
+    
+    <form id="AddNewMealForm">
+        <h3>New Meal Entry</h3>
+        <input type="file" name="MealPic" id="MealPic" accept="image/*" required>
+        <input type="text" placeholder="EnterMealName" id="MealName" name="MealName" required>
+        <input type="text" name="MealDescription" id="MealDescription" placeholder="Meal Description" required>
+        <input type="number" name="UnitPrice" id="UnitPrice" placeholder="Price per unit" required>
+        <select name="MealCategory" id="MealCategory" required>
+            <option value="Burger">Burger</option>
+            <option value="Rice">Rice</option>
+            <option value="Drinks">Drinks</option>
+            <option value="Pizza">Pizza</option>
+            <option value="Meat">Meat</option>
+        </select>
+        <button type="submit">Add New</button>
+    </form>
+    
+    <!-- end of admin panel -->
+
+
+    <!-- modal set ups -->
+    <div class="ModalOverlay Close">
+        <div class="Modal">
+            <span id="CloseModalBtn" class="button">
+                <i class="bi bi-x-lg"></i>
+            </span>
+
+            <div class="ModalContent">
+                <!-- forms are toggled depending on user clicks -->
+            </div>
+        </div>
+    </div>
+    <!-- modals set up end  -->
+
+    <!-- forms -->
+
+    <!-- adds a new user -->
+    <form id="SignUpForm" autocomplete="off">
+        <h5>Create Account</h5>
+        <input type="text" name="NewUserName" id="NewUserName" placeholder="Your Name" required>
+        <input type="email" name="NewUserEmail" id="NewUserEmail" placeholder="Your email" required>
+        <input type="password" name="NewUserPassword" id="NewUserPassword" placeholder="Password" required>
+        <button type="submit">Register</button>
+    </form>
+
+    <!-- Log in Existing user -->
+    <form id="LogInForm" autocomplete="off">
+        <h5>Log in</h5>
+        <input type="email" name="UserEmail" id="UserEmail" placeholder="Your email">
+        <input type="password" name="UserPassword" id="UserPassword" placeholder="Password">
+        <button type="submit">Log In</button>
+    </form>
+
+    <!-- make a user admin only done by admin -->
+    <form id="MakeAdminForm" autocomplete="off">
+        <h5>Make user admin</h5>
+        <input type="email" name="NewAdminEmail" id="NewAdminEmail" placeholder="User email">
+        <button type="submit">Make Admin</button>
+    </form>
+
+    <!-- account information -->
+    <div id="AccountInfo">
+        <h3>Logged in as</h3>
+        <div class="UserInfoDiv">
+            <!-- <h5 id="MyuserName">Richard</h5>
+                <span>Email: <h5 id="MyUserEmail">my emal....</h5></span>-->
+        </div>
+        <form>
+            <button type="submit" id="LogOutBtn">Log Out</button>
+        </form>
+    </div>
+
+
+    <!-- Cart for orders -->
+    <div class="MyOrders" id="MyOrders">
+ 
+    </div>
+
+    <!-- end of cart for orders -->
+
+    <!-- firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-functions.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-storage.js"></script>
+    <script>
+        // Your web app's Firebase configuration
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyC1S4x2rR8fus98-N9Xtj8gC80vBGSeS44",
+            authDomain: "sundaybitesite.firebaseapp.com",
+            databaseURL: "https://sundaybitesite-default-rtdb.firebaseio.com",
+            projectId: "sundaybitesite",
+            storageBucket: "sundaybitesite.appspot.com",
+            messagingSenderId: "279876722895",
+            appId: "1:279876722895:web:eae025d53231a243e717ba"
+        };
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+        const functions = firebase.functions();
+        const storage = firebase.storage();
+        const storageRef = storage.ref();
+        const Imageref = storageRef.child('images')
+        const OrdersRef = db.collection("Orders");
+        const MealsRef = db.collection("Meals");
+        const OrdersList = db.collection('Orders')
+         
+    </script>
+    <script src="Auth.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
